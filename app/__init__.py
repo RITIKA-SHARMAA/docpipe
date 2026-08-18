@@ -1,0 +1,1 @@
+"""DocPipe — document intelligence service."""
